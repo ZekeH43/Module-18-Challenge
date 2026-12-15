@@ -41,7 +41,7 @@ Open the local URL printed by Streamlit. Stop the server with Ctrl+C. Your ledge
 
 [ledger.py](ledger.py) defines the record, block, mining loop, and validator using only the Python standard library. The amount is parsed as a decimal and stored as fixed two-place text, so 12.5 and 12.50 have the same representation. Blocks use a UTC timestamp captured when a transaction is added. Mining stops after 100,000 attempts; an unsuccessful attempt leaves the ledger unchanged.
 
-[app.py](app.py) handles the form, session state, inspector, and tamper demonstration. The [original classroom entry point](Starter_Code/Instructions/Starter_Code/pychain.py) also launches this interface. For the hashing algorithm, validation rules, and an interview exercise, see the [code walkthrough](docs/walkthrough.md).
+[app.py](app.py) handles the form, session state, inspector, and tamper demonstration. The [original classroom entry point](Starter_Code/Instructions/Starter_Code/pychain.py) also launches this interface. For the hashing algorithm and validation rules, see the [code walkthrough](docs/walkthrough.md).
 
 ## Run the checks
 
