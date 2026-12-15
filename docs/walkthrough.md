@@ -12,4 +12,4 @@
 
 **Explain the limit.** If someone changes a record, re-mines it and every affected successor, their replacement chain can pass these local checks. Even a valid earlier prefix can pass. Detecting that a whole consistent history has been substituted requires a trusted reference outside this in-memory ledger.
 
-For interview practice, explain why the last-block edit is detectable, why two sessions should have separate ledgers, and why neither result proves that Alice authorized a payment.
+In short: the last-block edit is detectable because its stored hash no longer matches its contents; two sessions need separate ledgers so one visitor cannot change another's chain; and neither check proves that Alice authorized a payment.
